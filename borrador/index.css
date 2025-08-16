@@ -1,0 +1,210 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background: #000000;
+color: #000000;
+overflow-x: hidden;
+}
+
+/*menu galeria contactos bar*/
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #fff;
+padding: 20px 30px;
+border-bottom: 1px solid #eee;
+
+}
+
+.logo-text {
+font-weight: bold;
+font-size: 1.2rem;
+color: #000000;
+font-family: cursive;
+font-size: 25px;
+}
+
+.nav-links {
+display: flex;
+gap: 40px;
+list-style: none;
+}
+
+.nav-links li a {
+text-decoration: none;
+font-weight: bold;
+color: #000000;
+position: relative;
+font-family: cursive;
+}
+
+.nav-links li a::after {
+content: "";
+position: absolute;
+width: 0;
+height: 2px;
+left: 0;
+bottom: -5px;
+background: #5fcc37;
+transition: 0.3s;
+}
+
+.nav-links li a:hover::after {
+width: 100%;
+}
+
+/* Botón hamburguesa */
+.burger {
+display: none;
+font-size: 1.5rem;
+cursor: pointer;
+}
+
+/* HERO */
+.hero {
+position: relative;
+background: url("/palmeras.jpeg") no-repeat center center/cover;
+height: 90vh;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+padding: 40px;
+}
+
+
+.overlay {
+position: absolute;
+top: 0; left: 0;
+width: 100%; height: 100%;
+background: rgba(0,0,0,0.3);
+}
+
+.content {
+position: relative;
+color: #fff;
+max-width: 500px;
+animation: fadeInLeft 1.5s ease;
+}
+
+.content h1 {
+font-size: 2.5rem;
+}
+
+.slogan {
+margin: 20px 0;
+font-size: 1rem;
+}
+
+/* Social media */
+.social {
+margin-top: 10px;
+
+}
+
+.social a {
+margin-right: 15px;
+font-size: 1.4rem;
+color: #fff;
+transition: transform 0.3s;
+
+}
+
+.social a:hover {
+transform: scale(1.2);
+color: #ffcc00;
+}
+
+/* Logo */
+.logo-container {
+position: relative;
+animation: fadeInRight 1.5s ease;
+}
+
+.logo-container img {
+max-width: 280px;
+border-radius: 5px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+footer {
+text-align: center;
+padding: 15px;
+background: #111;
+color: #fff;
+font-size: 0.9rem;
+
+}
+
+
+/* ANIMATIONS */
+@keyframes fadeInLeft {
+from {opacity: 0; transform: translateX(-50px);}
+to {opacity: 1; transform: translateX(0);}
+}
+
+@keyframes fadeInRight {
+from {opacity: 0; transform: translateX(50px);}
+to {opacity: 1; transform: translateX(0);}
+}
+
+/* ------------------------
+RESPONSIVE
+------------------------- */
+@media (max-width: 768px) {
+.nav-links {
+position: absolute;
+top: 70px;
+right: 0;
+background: #fff;
+flex-direction: column;
+gap: 20px;
+width: 200px;
+padding: 20px;
+display: none;
+}
+
+.nav-links.active {
+display: flex;
+}
+
+.burger {
+display: block;
+}
+
+.hero {
+flex-direction: column;
+justify-content: center;
+text-align: center;
+}
+
+.content {
+max-width: 90%;
+}
+
+.logo-container {
+margin-top: 30px;
+}
+}
+
+@media (max-width: 480px) {
+.content h1 {
+font-size: 2rem;
+}
+
+.logo-container img {
+max-width: 200px;
+}
+}
+
+
+
+
